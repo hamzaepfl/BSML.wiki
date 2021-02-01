@@ -1,4 +1,4 @@
-# Building Structural Models Library (BSML)
+# [Building Structural Models Library (BSML)](https://github.com/hamzaepfl/BSML)
 
 Library of BIM models with their FEM counterparts and corresponding structural (mainly seismic) analysis.
 
