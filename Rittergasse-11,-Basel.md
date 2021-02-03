@@ -1,10 +1,10 @@
-# [Rittergrasse 11, Basel](https://github.com/hamzaepfl/BSML/tree/main/Historical%20buildings/Ritttergasse11Basel)
+# [Rittergrasse 11, Basel](https://github.com/hamzaepfl/BSML/tree/main/Historical%20buildings/Ritttergasse11Basel) 
 
 # Building characteristics
 
 ## 3D street view
 
-[[https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings/Ritttergasse11Basel/Streetview.png|alt=StreetView]]
+[[https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/Streetview.png|alt=StreetView]]
 
 ## General characteristics
 
@@ -26,10 +26,10 @@
 
 ## BIM model
 
-[[https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings/Ritttergasse11Basel/BIM%7B3D%7D.jpg|alt=BIM]]
+[[https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/BIM%7B3D%7D.jpg|alt=BIM]]
 
 ## EFM model
 
-[[https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings/Ritttergasse11Basel/EFM-Isometric.png|alt=EFM]]
+[[https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/EFM-Isometric.png|alt=EFM]]
 
 
