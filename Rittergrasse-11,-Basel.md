@@ -5,7 +5,7 @@
 
 [[https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/Streetview.png|alt=StreetView]]
 
-## General characteristics
+## [General characteristics](https://github.com/hamzaepfl/BSML/tree/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/SurveyData)
 
 * Address: Rittergrasse 11, Basel Switzerland
 * Office building, commercial and administration usage
@@ -23,11 +23,11 @@
 * Pitched roof 
 * More massive stone masonry wall foundations 
 
-## BIM model
+## [BIM model](https://github.com/hamzaepfl/BSML/tree/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/BIM)
 
 [[https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/BIM%7B3D%7D.jpg|alt=BIM]]
 
-## EFM model
+## [EFM model](https://github.com/hamzaepfl/BSML/tree/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM)
 
 [[https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/EFM-Isometric.png|alt=EFM]]
 
