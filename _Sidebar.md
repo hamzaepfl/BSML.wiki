@@ -1,6 +1,6 @@
 # [Home](https://github.com/hamzaepfl/BSML/wiki)
 
-# [Library overview] | (https://github.com/hamzaepfl/BSML/wiki/Library-overview)
+# [Library overview](https://github.com/hamzaepfl/BSML/wiki/Library-overview)
 
 # Historical buildings - Switzerland
 
