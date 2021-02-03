@@ -1,5 +1,5 @@
 
-# [Building](https:  github.com hamzaepfl BSML tree main Historical%20buildings Ritttergasse11Basel) characteristics
+# [Building](https://github.com/hamzaepfl/BSML/tree/main/Historical%20buildings/Ritttergasse11Basel) characteristics
 
 ## 3D street view
 
