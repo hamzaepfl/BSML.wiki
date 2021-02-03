@@ -1,4 +1,3 @@
-# [Rittergrasse 11, Basel](https://github.com/hamzaepfl/BSML/tree/main/Historical%20buildings/Ritttergasse11Basel) 
 
 # Building characteristics
 
