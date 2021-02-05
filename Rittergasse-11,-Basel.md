@@ -7,7 +7,7 @@
 
 ## [General characteristics](https://github.com/hamzaepfl/BSML/tree/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/SurveyData)
 
-* Address: Rittergrasse 11, Basel Switzerland
+* Address: Rittergasse 11, Basel Switzerland
 * Office building, commercial and administration usage
 * Year of construction: 1901
 * Number of storeys: 3 without counting basement and attic
