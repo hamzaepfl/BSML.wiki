@@ -37,7 +37,7 @@ BIM model of the structure up to LOD 300 according to [BIM Forum](https://bimfor
 
 [[https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/EFM-Isometric.png|alt=EFM]]
 
-Equivalent frame model based on the state of the art [macro element](https://github.com/eesd-epfl/OpenSees/wiki) formulation*. The discretization of elements has been generated using Francesco Vanin's  tool (SAMUEL**) for analyzing the seismic behavior of unreinforced masonry structures.
+Equivalent frame model created by Ivana Bozulic, based on the state of the art [macro element](https://github.com/eesd-epfl/OpenSees/wiki) formulation*. The discretization of elements has been generated using Francesco Vanin's  tool (SAMUEL**) for analyzing the seismic behavior of unreinforced masonry structures.
 
 `*` Source: Macro-element: Vanin F, Penna A, Beyer K (2019) "A three-dimensional macro-element for modelling of the in-plane and out-of-plane response of masonry walls,"  
 `**` Structural Analysis of Masonry Under Earthquake Loading, the software in not yet publicly available.
