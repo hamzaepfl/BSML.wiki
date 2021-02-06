@@ -27,13 +27,13 @@
 * Pitched roof 
 * More massive stone masonry wall foundations 
 
-## [BIM model](https://github.com/hamzaepfl/BSML/tree/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/BIM)
+# [BIM model](https://github.com/hamzaepfl/BSML/tree/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/BIM)
 
 [[https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/BIM%7B3D%7D.jpg|alt=BIM]]
 
 BIM model of the structure up to LOD 300 according to [BIM Forum](https://bimforum.org/lod/) specifications, and based on the survey 2D drawings. Stairs have not been included in the structural model. The roof is modeled as an architectural element (without dormers), its superstructure has not been modeled due to a lack of information on it. All openings have been approximated to be rectangular. Timber joists supporting the wood sheeting making the floor slabs were made spanning toward the shorter direction, their section and spacing have been hypothesized following woodwork standards (more info in the *report).
 
-## [EFM model](https://github.com/hamzaepfl/BSML/tree/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/SAMUEL)
+# [EFM model](https://github.com/hamzaepfl/BSML/tree/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/SAMUEL)
 
 [[https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/EFM-Isometric.png|alt=EFM]]
 
@@ -42,7 +42,7 @@ Equivalent frame model created by Ivana Bozulic, based on the state of the art [
 `*` Source: Macro-element: Vanin F, Penna A, Beyer K (2019) "A three-dimensional macro-element for modelling of the in-plane and out-of-plane response of masonry walls,"  
 `**` Structural Analysis of Masonry Under Earthquake Loading, the software in not yet publicly available.
 
-### Seismic Analysis
+## Seismic Analysis
 
 Earthquake analysis performed through the [OpenSees](https://opensees.berkeley.edu/index.php) software.
 
