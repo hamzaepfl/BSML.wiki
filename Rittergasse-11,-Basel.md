@@ -57,9 +57,19 @@ Behavior |  <img src="https://github.com/hamzaepfl/BSML/blob/main/Historical%20b
 
 * [**Pushover analysis**](https://github.com/hamzaepfl/BSML/tree/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/SAMUEL/PushoverAnalysis)
 
-Pushover analysis (rectangular distribution of forces) have been conducted in the two principal direction considering both senses. This gave us info on the capacity curve of the building which is then approximated bilinearly and used to assess the building to seismic case.
+Pushover analysis (rectangular distribution of forces) have been conducted in the two principal direction considering both senses. This gave us info on the capacity curve of the building which is then approximated bilinearly and used to assess the building to seismic case based on displacements.
 
-==> Insert images and info in a table
+| Direction | X+ | X- | Y+ | Y- |
+| --- | --- | --- | --- | --- |
+| Behavior | <img src="https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/SAMUEL/PushoverAnalysis/Rectangular/Images/X%2B.png" alt="X+" width="800" height="150"/> | <img src="https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/SAMUEL/PushoverAnalysis/Rectangular/Images/X-.png" alt="X-" width="800" height="150"/> | <img src="https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/SAMUEL/PushoverAnalysis/Rectangular/Images/Y%2B.png" alt="Y+" width="800" height="150"/> | <img src="https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/SAMUEL/PushoverAnalysis/Rectangular/Images/Y-.png" alt="Y-" width="800" height="150"/> |
+| V_peak [kN] | 6311 | 6678 | 6148 | 7105 |
+| d_peak [mm] | 45 | 38 | 44 | 53 |
+| V_ult [kN] | 5049 | 5343 | 4918 | 5684 |
+| d_ult [mm] | 81 | **79** | 372 | 137 |
+| V_el [kN] | 4418 | 4675 | **4304** | 4874 |
+| d_el [mm] | 15 | 13 | **9** | 11 |   
+
+=> Insert legend of capacity values
 
 More info in the *report
 
