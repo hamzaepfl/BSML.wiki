@@ -54,7 +54,7 @@ Modal analysis have first been performed to get the fundamental period (0.305 s)
 
 * [**Pushover analysis**](https://github.com/hamzaepfl/BSML/tree/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/SAMUEL/PushoverAnalysis)
 
-Pushover analysis have been conducted in the two principal direction considering both senses. This gave us info on the capacity curve of the building which is then approximated bilinearly and used to assess the building to seismic case.
+Pushover analysis (rectangular distribution of forces) have been conducted in the two principal direction considering both senses. This gave us info on the capacity curve of the building which is then approximated bilinearly and used to assess the building to seismic case.
 
 ==> Insert images and info in a table
 
