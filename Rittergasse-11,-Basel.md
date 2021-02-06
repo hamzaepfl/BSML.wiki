@@ -69,7 +69,9 @@ Pushover analysis (rectangular distribution of forces) have been conducted in th
 | V_el [kN] | 4418 | 4675 | **4304** | 4874 |
 | d_el [mm] | 15 | 13 | **9** | 11 |   
 
-=> Insert legend of capacity values
+Illustration of the values extracted from the capacity curves:
+
+![LegendValues](https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/SAMUEL/PushoverAnalysis/Rectangular/Images/LegendCapacity.png)
 
 More info in the *report
 
