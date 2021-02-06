@@ -31,7 +31,7 @@
 
 [[https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/BIM%7B3D%7D.jpg|alt=BIM]]
 
-BIM model of the structure up to LOD 300 according to [BIM Forum](https://bimforum.org/lod/) specifications, and based on the survey 2D drawings. Stairs have not been included in the structural model. The roof is modeled as an architectural element (without dormers), its superstructure has not been modeled due to a lack of information on it. All openings have been approximated to be rectangular. Timber joists supporting the wood sheeting making the floor slabs were made spanning toward the shorter direction, their section and spacing have been hypothesized following woodwork standards (more info in the *report).
+BIM model (created on Revit) of the structure up to LOD 300 according to [BIM Forum](https://bimforum.org/lod/) specifications, and based on the survey 2D drawings. Stairs have not been included in the structural model. The roof is modeled as an architectural element (without dormers), its superstructure has not been modeled due to a lack of information on it. All openings have been approximated to be rectangular. Timber joists supporting the wood sheeting making the floor slabs were made spanning toward the shorter direction, their section and spacing have been hypothesized following woodwork standards (full workflow available in the *report).
 
 # [EFM model](https://github.com/hamzaepfl/BSML/tree/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/SAMUEL)
 
