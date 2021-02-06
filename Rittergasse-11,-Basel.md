@@ -50,7 +50,10 @@ Earthquake analysis performed through the [OpenSees](https://opensees.berkeley.e
 
 Modal analysis have first been performed to get the fundamental period (0.305 s) and visualize the different modes behavior.
 
-=> Insert images and info about modes in a table
+Mode | 1 | 2 | 3 | 4 | 5 | 6 |
+--- | :---: | :---: | :---: | :---:| :---: | :---: |
+Period [s] | 0.305 | 0.283 | 0.267 | 0.210 | 0.209 | 0.197 |
+Behavior |  <img src="https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/SAMUEL/ModalAnalysis/Images/Mode1.png" alt="Mode1" width="800" height="150"/> | <img src="https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/SAMUEL/ModalAnalysis/Images/Mode2.png" alt="Mode2" width="800" height="150"/> | <img src="https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/SAMUEL/ModalAnalysis/Images/Mode3.png" alt="Mode3" width="800" height="150"/> | <img src="https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/SAMUEL/ModalAnalysis/Images/Mode4.png" alt="Mode4" width="800" height="150"/> | <img src="https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/SAMUEL/ModalAnalysis/Images/Mode5.png" alt="Mode5" width="800" height="150"/> | <img src="https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/SAMUEL/ModalAnalysis/Images/Mode6.png" alt="Mode6" width="800" height="150"/> |
 
 * [**Pushover analysis**](https://github.com/hamzaepfl/BSML/tree/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/SAMUEL/PushoverAnalysis)
 
