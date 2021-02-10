@@ -96,3 +96,11 @@ Total displacements <br> Direction Y |  <img src="https://github.com/hamzaepfl/B
 Tri-directional combination, CQC:
 
 [[https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/RobotStructuralAnalysis/Images/cqcTridirectional.PNG |alt=cqcXYZ]]
+
+* **Pushover analysis**
+
+Robot Structural Analysis can not be trusted to perform nonlinear pushover analysis of unreinforced masonry buildings, as illustrated by the linear capacity curve given below which is completely absurd.
+
+[[https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/RobotStructuralAnalysis/Images/CapacityCurveX%2B.PNG]]
+
+More info in the *report.
