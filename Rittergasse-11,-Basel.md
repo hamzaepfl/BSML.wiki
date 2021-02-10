@@ -33,7 +33,7 @@
 
 BIM model (created on Revit) of the structure up to LOD 300 according to [BIM Forum](https://bimforum.org/lod/) specifications, and based on the survey 2D drawings. Stairs have not been included in the structural model. The roof is modeled as an architectural element (without dormers), its substructure has not been modeled due to a lack of information on it. All openings have been approximated to be rectangular. Timber joists supporting the wood sheeting making the floor slabs were made spanning toward the shorter direction, their section and spacing have been hypothesized following woodwork standards (full workflow available in the *report).
 
-# [EFM model](https://github.com/hamzaepfl/BSML/tree/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/SAMUEL)
+# [EFM model, SAMUEL](https://github.com/hamzaepfl/BSML/tree/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/SAMUEL)
 
 [[https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/EFM-Isometric.png|alt=EFM]]
 
@@ -75,4 +75,24 @@ Illustration of the values extracted from the capacity curves:
 
 More info in the *report
 
-==> Add FEA with RSA 
+# [FEA model, Robot Structural Analysis](https://github.com/hamzaepfl/BSML/tree/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/RobotStructuralAnalysis)
+
+[[https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/RobotStructuralAnalysis/Images/FEmodel.PNG|alt=FEA]]
+
+Model generated using the direct integration tool between Revit and Robot Structural Analysis.
+
+## Seismic Analysis
+
+* **Modal Analysis**
+
+Seismic modal (6 modes) analysis in three directions, without accounting for eccentricities.
+
+Mode | 1 | 2 | 3 | 4 | 5 | 6 | CQC|
+--- | :---: | :---: | :---: | :---:| :---: | :---: | :---: |
+Period [s] | 0.29 | 0.26 | 0.25 | 0.20 | 0.17 | 0.16 | - |
+Total displacements <br> Direction X |  <img src="https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/RobotStructuralAnalysis/Images/Mode1X.PNG" alt="Mode1" width="800" height="150"/> | <img src="https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/RobotStructuralAnalysis/Images/Mode2X.PNG" alt="Mode2" width="800" height="150"/> | <img src="https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/RobotStructuralAnalysis/Images/Mode3X.PNG" alt="Mode3" width="800" height="150"/> | <img src="https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/RobotStructuralAnalysis/Images/Mode4X.PNG" alt="Mode4" width="800" height="150"/> | <img src="https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/RobotStructuralAnalysis/Images/Mode5X.PNG" alt="Mode5" width="800" height="150"/> | <img src="https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/RobotStructuralAnalysis/Images/Mode6X.PNG" alt="Mode6" width="800" height="150"/> | <img src="https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/RobotStructuralAnalysis/Images/cqcX.PNG" alt="Mode6" width="800" height="150"/> | 
+Total displacements <br> Direction Y |  <img src="https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/RobotStructuralAnalysis/Images/Mode1Y.PNG" alt="Mode1" width="800" height="150"/> | <img src="https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/RobotStructuralAnalysis/Images/Mode2Y.PNG" alt="Mode2" width="800" height="150"/> | <img src="https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/RobotStructuralAnalysis/Images/Mode3Y.PNG" alt="Mode3" width="800" height="150"/> | <img src="https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/RobotStructuralAnalysis/Images/Mode4Y.PNG" alt="Mode4" width="800" height="150"/> | <img src="https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/RobotStructuralAnalysis/Images/Mode5Y.PNG" alt="Mode5" width="800" height="150"/> | <img src="https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/RobotStructuralAnalysis/Images/Mode6Y.PNG" alt="Mode6" width="800" height="150"/> | <img src="https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/RobotStructuralAnalysis/Images/cqcY.PNG" alt="Mode6" width="800" height="150"/> |
+
+Tri-directional combination, CQC:
+
+[[https://github.com/hamzaepfl/BSML/blob/main/Historical%20buildings%20-%20Switzerland/Ritttergasse11Basel/FEM/RobotStructuralAnalysis/Images/cqcTridirectional.PNG |alt=cqcXYZ]]
